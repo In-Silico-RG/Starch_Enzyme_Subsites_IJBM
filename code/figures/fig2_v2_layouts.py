@@ -8,7 +8,7 @@ Data panel: residue types per position, one vote per protein (UniProt accession)
 
 Run:  ~/miniconda3/bin/python code/figures/fig2_v2_data.py
       ~/miniconda3/bin/python code/figures/fig2_v2_layouts.py [A B C]
-Writes figures/candidates/fig2_v2_{A,B,C}.{png,pdf} (PNG at 300 dpi).
+Writes ../Manuscritos/Short/figures/candidates/fig2_v2_{A,B,C}.{png,pdf} (PNG at 300 dpi).
 """
 import csv
 import sys
@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fig2_v2_struct as S
 
 P = S.P
-OUT = P / 'figures/candidates'
+OUT = P / '../Manuscritos/Short/figures/candidates'
 OUT.mkdir(parents=True, exist_ok=True)
 WORK = S.WORK
 COUNTS = WORK / 'per_protein_counts.tsv'

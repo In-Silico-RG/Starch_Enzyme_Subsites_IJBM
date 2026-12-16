@@ -15,8 +15,8 @@ Material reused
       predicted not tolerated; -2/+2 variable, enzyme-dependent; outer subsites and O6 free, predicted tolerated;
       O6 predicted least obstructive (hypothesis (i)). No tick/cross marks (layout C): these are predictions.
 Output: 13.3 x 5.32 cm (5:2), 600 dpi (3142 x 1257 px, above the Elsevier minimum 1328 x 531 px); fonts >= 8 pt.
-  candidates -> figures/candidates/graphical_abstract/ga_{A,B,C}.{png,pdf}
-  --pick X   -> manuscript_ijbm/submission/graphical_abstract.{png,pdf,tiff}
+  candidates -> ../Manuscritos/IJBM/figures/candidates/graphical_abstract/ga_{A,B,C}.{png,pdf}
+  --pick X   -> ../Manuscritos/IJBM/submission/graphical_abstract.{png,pdf,tiff}
 Run: ~/miniconda3/bin/python code/figures/graphical_abstract.py [--pick B]
 """
 import sys
@@ -33,9 +33,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fig1_protein_chem as K          # noqa: E402
 
 P = Path(__file__).resolve().parents[2]
-WORKA = P / 'figures/candidates/descriptive/work'
-OUT = P / 'figures/candidates/graphical_abstract'
-SUB = P / 'manuscript_ijbm/submission'
+WORKA = P / '../Manuscritos/IJBM/figures/candidates/descriptive/work'
+OUT = P / '../Manuscritos/IJBM/figures/candidates/graphical_abstract'
+SUB = P / '../Manuscritos/IJBM/submission'
 OUT.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({'font.family': 'Liberation Sans', 'font.size': 8, 'pdf.fonttype': 42})

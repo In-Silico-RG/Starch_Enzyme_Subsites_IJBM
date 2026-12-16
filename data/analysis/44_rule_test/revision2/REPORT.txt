@@ -37,14 +37,14 @@
   cross-tab (inner, class): out Al: 1/4 m=1, mean 0.52; out Ar: 0/2 m=1, mean 0.43; out H: 0/3 m=1, mean 0.57; in Al: 0/4 m=1, mean 0.56; in Ar: 3/8 m=1, mean 0.75; in H: 11/14 m=1, mean 0.94
 
 == C. Map against experiment
-  21 cells: published 19/21, trivial 17/21; discordant: published right/trivial wrong 2, reverse 0; exact McNemar (binomial) two-sided p = 0.500
-  INV cells 12/14; trivial "blocked" cells 10/12
+  21 cells: published 18/19, trivial 16/19; discordant: published right/trivial wrong 2, reverse 0; exact McNemar (binomial) two-sided p = 0.500
+  INV cells 11/12; trivial "blocked" cells 9/10
   INV GH13: 4/4
   INV GH14: 4/5
-  INV GH15: 4/5
-  without abstract-only cells (GH13 +2 O6, GH15 -1 O2, GH15 +1 O2): 17/18; INV 11/12
-  full-text evidence only: 17/18; INV 11/12
-  permuted maps (10000): mean fraction 0.593 (95% 0.400-0.789); P(>= 0.905) = 0.0006; INV mean 0.634 (95% 0.375-0.875); P(>= 0.857) = 0.0564
+  INV GH15: 3/3
+  without abstract-only cells (): 18/19; INV 11/12
+  full-text evidence only: 18/19; INV 11/12
+  permuted maps (10000): mean fraction 0.602 (95% 0.389-0.812); P(>= 0.947) = 0.0003; INV mean 0.648 (95% 0.375-0.889); P(>= 0.917) = 0.0156
 
 == D. GH13 map over the endo-alpha-amylase groups
   alpha-amylase groups: 13; entries 50

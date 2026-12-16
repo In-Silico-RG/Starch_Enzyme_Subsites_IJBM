@@ -1,5 +1,5 @@
 """Whole-protein panels of the Figure 1 candidates rendered with ChimeraX (Recipe A, cleft variant, of
-figures/references/REFERENCES.md section C): soft lighting (ambient occlusion), black
+../Manuscritos/IJBM/figures/references/REFERENCES.md section C): soft lighting (ambient occlusion), black
 silhouettes, cartoon in desaturated domain colours, light-grey molecular surface 65 % transparent (style
 'transparent', candidate A) or opaque surface in the domain colours (style 'opaque', candidate B); the sugar
 units ball-and-stick with carbons in the subsite colour (units outside -3..+3 grey), catalytic residues as sticks

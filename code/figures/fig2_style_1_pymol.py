@@ -1,5 +1,5 @@
 """Style 1: PyMOL ray-traced, black outlines (ray_trace_mode 1), thin sticks, sugar ball-and-stick, faint thin
-backbone trace, depth cue, slight perspective. Writes figures/candidates/styles/style_1*.png.
+backbone trace, depth cue, slight perspective. Writes ../Manuscritos/IJBM/figures/candidates/styles/style_1*.png.
 Run: ~/miniconda3/bin/python code/figures/fig2_style_1_pymol.py
 """
 import fig2_style_common as C

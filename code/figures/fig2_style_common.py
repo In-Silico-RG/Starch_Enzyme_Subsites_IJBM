@@ -34,7 +34,7 @@ import fig2_v2_struct as S
 
 P = S.P
 PDB = '1G94'
-OUT = P / 'figures/candidates/styles'
+OUT = P / '../Manuscritos/IJBM/figures/candidates/styles'
 OUT.mkdir(parents=True, exist_ok=True)
 WORK = P / 'data/figures/fig2_style_work'
 WORK.mkdir(parents=True, exist_ok=True)

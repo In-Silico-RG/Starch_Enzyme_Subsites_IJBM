@@ -4,10 +4,10 @@
   H positions at -1/+1: 14; m = 1: 11; variable (m < 0.9): GH13 G183 0.50, GH13 K182 0.63
 
 == A2. H - Al, class labels permuted within strata
-  all: H 17 Al 8 diff +0.333; p2 0.0053; family p2 0.0053; location p1 0.0176 p2 0.0176; family x location p2 0.0177
-  no-catalytic: H 12 Al 8 diff +0.279; p2 0.0366; family p2 0.0339; location p1 0.0429 p2 0.0429; family x location p2 0.0433
-  groups>=5: H 16 Al 6 diff +0.454; p2 0.0011; family p2 0.0004; location p1 0.0022 p2 0.0022; family x location p2 0.0014
-  groups>=5 no-catalytic: H 11 Al 6 diff +0.406; p2 0.0094; family p2 0.0041; location p1 0.0048 p2 0.0048; family x location p2 0.0047
+  all: H 17 Al 8 diff +0.333; p2 0.0053; family p2 0.0053; location p1 0.0173 p2 0.0173; family x location p2 0.0205
+  no-catalytic: H 12 Al 8 diff +0.279; p2 0.0366; family p2 0.0339; location p1 0.0433 p2 0.0433; family x location p2 0.0421
+  groups>=5: H 16 Al 6 diff +0.454; p2 0.0011; family p2 0.0004; location p1 0.0017 p2 0.0017; family x location p2 0.0016
+  groups>=5 no-catalytic: H 11 Al 6 diff +0.406; p2 0.0093; family p2 0.0041; location p1 0.0039 p2 0.0039; family x location p2 0.0050
   at -1/+1 only: H 14 Al 4 diff +0.375 p1 0.0069 p2 0.0069
 
 == A3. H-Al variants (D_tests.tsv)
@@ -40,19 +40,19 @@
   GH31 T544: m 0.20 (5 groups) / m_map 0.17 (6 groups)
 
 == C. Map against experiment: observed vs trivial map vs permuted states
-  published map: 19/21 cells agree
-  by state: EXP 4/4; VAR 3/3; INV 12/14
-  trivial map (-1/+1 blocked, rest tolerated): 17/21 on the 21 cells; 19/25 on all 25
-  trivial map, "blocked" cells among the 21: 10/12
-  permuted states (1000, within family, scored on the 25 literature cells): agreement fraction mean 0.585, 95% range 0.381-0.789; cells with a prediction mean 19.4; P(fraction >= 0.905) = 0.001
-  INV cells only: observed 12/14 = 0.857; permuted mean 0.626, 95% range 0.375-0.875; P(>= observed) = 0.048
-  base rate: 13 of 25 literature cells not tolerated
+  published map: 18/19 cells agree
+  by state: EXP 4/4; VAR 3/3; INV 11/12
+  trivial map (-1/+1 blocked, rest tolerated): 16/19 on the 21 cells; 18/23 on all 25
+  trivial map, "blocked" cells among the 21: 9/10
+  permuted states (1000, within family, scored on the 25 literature cells): agreement fraction mean 0.595, 95% range 0.389-0.800; cells with a prediction mean 17.6; P(fraction >= 0.947) = 0.001
+  INV cells only: observed 11/12 = 0.917; permuted mean 0.641, 95% range 0.375-0.875; P(>= observed) = 0.016
+  base rate: 12 of 23 literature cells not tolerated
   P: 18 cells, 17/18 informative agree, 8 rest on it alone
-  Me: 8 cells, 7/8 informative agree, 2 rest on it alone
+  Me: 6 cells, 6/6 informative agree, 0 rest on it alone
   HE: 3 cells, 3/3 informative agree, 0 rest on it alone
   glycosyl: 4 cells, 2/2 informative agree, 0 rest on it alone
   other: 3 cells, 3/3 informative agree, 0 rest on it alone
-  without phosphate data: 13 cells keep a result, 10/11 informative agree
+  without phosphate data: 11 cells keep a result, 9/9 informative agree
 
 == D. 50% sequence groups of GH13 and GH31
   UniProt lookup failed for PDB:1W9X: HTTP Error 400: Bad Request

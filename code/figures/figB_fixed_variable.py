@@ -1,5 +1,5 @@
 """Descriptive candidate B, "Fixed versus variable": the residue at a fixed contact position and at a variable
-one next to it in sequence, from one representative of every 50 % sequence group, superposed in the family frame.
+one next to it in sequence, from one representative of every distinct enzyme, superposed in the family frame.
 
 Data
   data/analysis/44_rule_test/clusters_bound.tsv  50 % groups (cl50) of the ligand-bound GH13 / GH31 entries,
@@ -19,7 +19,7 @@ Drawing: ChimeraX, frame of 1AMY / 2QMJ. Faded reference cartoon; one thin stick
   C-alpha) per group, carbons by residue type: aromatic F/Y/W orange #E69F00, aliphatic A/V/L/I/M/P/C/G pink
   #CC79A7, polar S/T/N/Q/D/E/K/R/H blue #0072B2 (the colours of the contact classes; here assigned by residue type);
   the sugar of one entry (GH13 1QHO, GH31 3WEO, both in the frame) as gold sticks with subsite numbers.
-Writes figures/candidates/descriptive/figB_fixed_variable.{png,pdf}, 7 in wide, 300 dpi.
+Writes ../Manuscritos/IJBM/figures/candidates/descriptive/figB_fixed_variable.{png,pdf}, 7 in wide, 300 dpi.
 Run: ~/miniconda3/bin/python code/figures/figB_fixed_variable.py [--rerender] [--draft]
 """
 import hashlib
@@ -332,7 +332,7 @@ def main():
          ]
     fig.legend(handles=h, loc='center', bbox_to_anchor=(0.5, 0.26 / H), ncol=4, frameon=False, fontsize=6.5,
                handlelength=1.8, columnspacing=1.2, handletextpad=0.5)
-    fig.text(0.5, 0.05 / H, 'A7 = Ala in 7 groups (one representative per 50 % sequence group); '
+    fig.text(0.5, 0.05 / H, 'A7 = Ala in 7 groups (one representative per distinct enzyme); '
              '–n = n groups without a residue at the position', ha='center', va='bottom', fontsize=6.5, color='0.25')
     fig.savefig(F.OUT / 'figB_fixed_variable.png', dpi=300)
     fig.savefig(F.OUT / 'figB_fixed_variable.pdf', dpi=300)

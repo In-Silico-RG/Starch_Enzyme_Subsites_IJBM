@@ -25,7 +25,7 @@ frame (03_frames superposition), viewing direction of fig2_v3 carried into the f
 r = 0.22 A; each O2, O3, O6 a sphere r = 0.50 A coloured by its 45 state; holding residues thin sticks r = 0.14 A
 (side chain from CA, or N-CA-C-O when the partner is main chain), carbons vermillion (fixed position) or sky blue
 (variable position); thin grey dashes from each oxygen to its partner atoms.
-Writes figures/candidates/descriptive/figA_map_on_molecule.{png,pdf}, 7 in wide, 300 dpi.
+Writes ../Manuscritos/IJBM/figures/candidates/descriptive/figA_map_on_molecule.{png,pdf}, 7 in wide, 300 dpi.
 Run: ~/miniconda3/bin/python code/figures/figA_map_on_molecule.py [--rerender]
 """
 import hashlib

@@ -19,7 +19,7 @@ import numpy as np
 P = Path(__file__).resolve().parents[2]
 CIF = P / 'data/census/cif'
 D44 = P / 'data/analysis/44_rule_test'
-OUT = P / 'figures/candidates/fig2_v3'
+OUT = P / '../Manuscritos/IJBM/figures/candidates/fig2_v3'
 WORK = OUT / 'work'
 WORK.mkdir(parents=True, exist_ok=True)
 

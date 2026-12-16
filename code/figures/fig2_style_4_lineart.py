@@ -1,7 +1,7 @@
 """Style 4: minimalist line-art. Only the sugar units (ball-and-stick, neutral grey carbons) and the side chains
 from CA (class-coloured carbons), hydrogen-bond dashes; nothing else. ChimeraX flat shading (no lighting
 gradient) with thick silhouette outlines, orthographic camera: a journal line-drawing look.
-Writes figures/candidates/styles/style_4*.png.
+Writes ../Manuscritos/IJBM/figures/candidates/styles/style_4*.png.
 Run: ~/miniconda3/bin/python code/figures/fig2_style_4_lineart.py
 """
 import fig2_style_common as C

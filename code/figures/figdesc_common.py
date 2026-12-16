@@ -1,5 +1,5 @@
 """Common code for the descriptive structure figures (candidates A-D), in the style of Figure 2 v3
-(code/figures/fig2_v3_*.py; Recipe A of figures/references/REFERENCES.md).
+(code/figures/fig2_v3_*.py; Recipe A of ../Manuscritos/IJBM/figures/references/REFERENCES.md).
 
 Everything is drawn in the family frame of data/calc/03_frames (GH13: 1AMY chain A; GH31: 2QMJ chain A):
 x_frame = R x + t with R, t of superposition.tsv for the chain (family, pdb, chain). The viewing directions are
@@ -31,7 +31,7 @@ CIF = C.CIF
 D44 = C.D44
 D45 = P / 'data/analysis/45_hydroxyl_map'
 FR = P / 'data/calc/03_frames'
-OUT = P / 'figures/candidates/descriptive'
+OUT = P / '../Manuscritos/IJBM/figures/candidates/descriptive'
 WORK = OUT / 'work'
 WORK.mkdir(parents=True, exist_ok=True)
 

@@ -20,7 +20,7 @@ import gemmi
 
 P = Path(__file__).resolve().parents[2]
 CIF = P / 'data/census/cif'
-OUT = P / 'figures/candidates/fig1_protein'
+OUT = P / '../Manuscritos/IJBM/figures/candidates/fig1_protein'
 WORK = OUT / 'work'
 WORK.mkdir(parents=True, exist_ok=True)
 UNITS33 = P / 'data/analysis/33_subsites/units.tsv'

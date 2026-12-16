@@ -1,6 +1,6 @@
 """Style 2: ChimeraX, soft ambient-occlusion lighting (lighting soft: 64 directional shadows), silhouette edges,
 thin sticks, sugar ball-and-stick, no cartoon, slight perspective.
-Writes figures/candidates/styles/style_2*.png.
+Writes ../Manuscritos/IJBM/figures/candidates/styles/style_2*.png.
 Run: ~/miniconda3/bin/python code/figures/fig2_style_2_chimerax.py
 """
 import fig2_style_common as C

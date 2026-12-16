@@ -21,7 +21,7 @@ Steps per family
     thin grey outlines; no cartoon.
  4. Labels (residues, ring positions) by the greedy placement of fig2_v2_struct.place_labels, with leaders.
 
-Writes figures/candidates/styles/zoom_GH13.png, zoom_GH31.png (3.45 in, 300 dpi) and
+Writes ../Manuscritos/IJBM/figures/candidates/styles/zoom_GH13.png, zoom_GH31.png (3.45 in, 300 dpi) and
 zoom_pair.png (7 in, 300 dpi).
 Run: ~/miniconda3/bin/python code/figures/fig2_zoom.py
 """

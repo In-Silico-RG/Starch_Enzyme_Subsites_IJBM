@@ -174,10 +174,12 @@ LIT = {
     ('GH14', '-1', 'O6'): {'P': 'N'},
     ('GH14', '+1', 'O3'): {'P': 'N'},
     ('GH14', '+1', 'O6'): {'P': 'T'},
-    ('GH15', '-1', 'O2'): {'Me': 'N'},
+    # ('GH15', '-1', 'O2'): {'Me': 'N'},   removed 2026-12-16 (AFC): its only source, Lemieux 1996, measures
+    #     methyl alpha-isomaltoside, an alpha(1->6) substrate, so it cannot score an alpha(1->4) oxygen.
     ('GH15', '-1', 'O3'): {'Me': 'N', 'P': 'N'},
     ('GH15', '-1', 'O6'): {'Me': 'N', 'P': 'N', 'other': 'N'},                # 6'-F, 6'-Br
-    ('GH15', '+1', 'O2'): {'Me': 'T'},
+    # ('GH15', '+1', 'O2'): {'Me': 'T'},   removed 2026-12-16 (AFC), same reason: the tolerated 2-O-methyl
+    #     result is Lemieux 1996 on methyl alpha-isomaltoside.
     ('GH15', '+1', 'O3'): {'P': 'N', 'Me': 'N'},
     ('GH15', '+2', 'O3'): {'P': 'T'},
     # cells without a prediction in the published map

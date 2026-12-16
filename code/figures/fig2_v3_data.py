@@ -1,17 +1,17 @@
 """Figure 2 v3, panel c: how fixed each contact position is across proteins.
 
 Data: data/analysis/44_rule_test/C_identity_T20.tsv, 36 positions (GH13 17, GH31 19), reference numbering
-(GH13 1AMY, GH31 2QMJ). Per position: m50 = fraction of the 50 %-identity sequence groups (one vote per group)
+(GH13 1AMY, GH31 2QMJ). Per position: m50 = fraction of the 50 %-identity distinct enzymes (one vote per group)
 whose residue at the position is the modal type (modal50); n_cl50 = number of groups with a residue there;
 class_cluster50 = contact class (H, Ar, Al) by the same group vote; subsites = subsites contacted.
 
 Drawing: one dot per position at height m50 (axis 0-1), with a stem from 0. Positions grouped by family, then by
 subsite group (-1/+1 = contacts subsite -1 or +1; outer = only -2, -3, +2, +3) and by class (H, Ar, Al; one
 tie at GH31 Thr544 drawn grey); within a group by m50 then by number. Catalytic residues drawn as open rings
-around the dot; positions with fewer than 5 sequence groups (n_cl50 < 5) drawn as open dots. Below each dot: reference residue and number; above: modal residue type (one-letter) when it
+around the dot; positions with fewer than 5 distinct enzymes (n_cl50 < 5) drawn as open dots. Below each dot: reference residue and number; above: modal residue type (one-letter) when it
 differs from the reference residue. Okabe-Ito colours as in panels a and b.
 
-Writes figures/candidates/fig2_v3/fig2_v3_c.{png,pdf} (7 in wide, 300 dpi).
+Writes ../Manuscritos/IJBM/figures/candidates/fig2_v3/fig2_v3_c.{png,pdf} (7 in wide, 300 dpi).
 Run: ~/miniconda3/bin/python code/figures/fig2_v3_data.py
 """
 import csv
@@ -88,7 +88,7 @@ def draw(fig):
         ax.plot([x, x], [0, r['m']], color=col, lw=1.4, solid_capstyle='butt', zorder=1)
         if r['n'] >= NMIN:
             ax.scatter([x], [r['m']], s=22, color=col, zorder=3, edgecolor='white', linewidth=0.4)
-        else:                                       # fewer than NMIN sequence groups: open dot
+        else:                                       # fewer than NMIN distinct enzymes: open dot
             ax.scatter([x], [r['m']], s=20, facecolor='white', edgecolor=col, linewidth=1.0, zorder=3)
         if r['cat']:
             ax.scatter([x], [r['m']], s=58, facecolor='none', edgecolor=C.CAT_USED, linewidth=0.9, zorder=4)
@@ -125,7 +125,7 @@ def draw(fig):
          Line2D([], [], marker='o', ls='', color=C.COL['Ar'], ms=4.5, label='Ar (aromatic residue)'),
          Line2D([], [], marker='o', ls='', color=C.COL['Al'], ms=4.5, label='Al (aliphatic)'),
          Line2D([], [], marker='o', ls='', color='0.55', ms=4.5, label='tie'),
-         Line2D([], [], marker='o', ls='', mfc='white', mec='0.4', ms=4.5, mew=1.0, label='< 5 sequence groups'),
+         Line2D([], [], marker='o', ls='', mfc='white', mec='0.4', ms=4.5, mew=1.0, label='< 5 distinct enzymes'),
          Line2D([], [], marker='o', ls='', mfc='none', mec=C.CAT_USED, ms=6.5, mew=0.9, label='catalytic')]
     fig.legend(handles=h, loc='lower center', bbox_to_anchor=(0.53, -0.005), ncol=6, frameon=False, fontsize=6.5,
                handletextpad=0.3, columnspacing=1.2)

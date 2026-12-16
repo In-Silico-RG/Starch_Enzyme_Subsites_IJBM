@@ -1,6 +1,6 @@
 """Figure 2 v3, panels a (GH13, PDB 1G94) and b (GH31, PDB 3WEO): active-site zooms in the style of the
 published examples 01 (Nat Commun 2017 Fig. 3) and 03 (JACS 2022 Fig. 3), Recipe A of
-figures/references/REFERENCES.md.
+../Manuscritos/IJBM/figures/references/REFERENCES.md.
 
 Data: deposited coordinates only (data/census/cif/{1G94,3WEO}.cif; model 1; ChimeraX reads the mmCIF
 directly, gemmi reads the same file for the geometry used by the view search and the label placement).
@@ -27,7 +27,7 @@ Steps per panel
     other labels, thumbnail or panel edge, distance, and leader lines crossing bonds or labels; leader lines for
     labels more than 1 A from their atom. Subsite numbers placed on or beside their rings.
 
-Writes figures/candidates/fig2_v3/fig2_v3_a.{png,pdf}, fig2_v3_b.{png,pdf} (3.42 in wide,
+Writes ../Manuscritos/IJBM/figures/candidates/fig2_v3/fig2_v3_a.{png,pdf}, fig2_v3_b.{png,pdf} (3.42 in wide,
 300 dpi, with legend) and the renders in fig2_v3/work/.
 Run: ~/miniconda3/bin/python code/figures/fig2_v3_struct.py [--rerender]
 """

@@ -240,6 +240,10 @@ def chem_chain(ax, tag):
     for s, u in info['units'].items():
         ax.text(u['cen'][0], ybot, C.sub_label(s), color='black', fontsize=C.FS_SUB,
                 fontweight='bold', ha='center', va='center')
+    # chain ends (readability revision 2026-11-24): non-reducing end at left, reducing end at right
+    xs_c = [u['cen'][0] for u in info['units'].values()]
+    ax.text(min(xs_c) - 0.07 * w, ybot, '\u2190 non-reducing end', fontsize=FS, ha='right', va='center', color='0.25')
+    ax.text(max(xs_c) + 0.07 * w, ybot, 'reducing end \u2192', fontsize=FS, ha='left', va='center', color='0.25')
     # scissile bond C1(-1)-O4(+1): short bar across the bond and a scissors mark
     (x1, y1), (x2, y2) = info['cut']
     mx, my = (x1 + x2) / 2, (y1 + y2) / 2

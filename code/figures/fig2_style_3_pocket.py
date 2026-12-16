@@ -1,7 +1,7 @@
 """Style 3: pocket surface. ChimeraX solvent-excluded surface of the protein (chain A, probe 1.4 A) shown only
 within 7 A of the sugar units, semi-transparent; surface patches of the figure residues coloured by their class,
 the rest light grey; residues as thin sticks under the surface, sugar as sticks (ball-and-stick) inside.
-Writes figures/candidates/styles/style_3*.png.
+Writes ../Manuscritos/IJBM/figures/candidates/styles/style_3*.png.
 Run: ~/miniconda3/bin/python code/figures/fig2_style_3_pocket.py
 """
 import fig2_style_common as C

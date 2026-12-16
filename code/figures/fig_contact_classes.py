@@ -19,7 +19,7 @@ Method:
     the trimmed chain drew as broken segments easily confused with H-bond dashes), ray-trace with PyMOL (orthoscopic, identity view) and place labels with matplotlib using
     the exact orthoscopic projection.
 Run:  ~/miniconda3/bin/python code/figures/fig_contact_classes.py
-Writes figures/fig2_contact_classes.{png,pdf}; intermediates in data/figures/fig2_work/.
+Writes ../Manuscritos/Short/figures/fig2_contact_classes.{png,pdf}; intermediates in data/figures/fig2_work/.
 """
 import csv
 import math
@@ -38,7 +38,7 @@ P = Path(__file__).resolve().parents[2]
 CIF = P / 'data/census/cif'
 WORK = P / 'data/figures/fig2_work'
 WORK.mkdir(parents=True, exist_ok=True)
-OUTDIR = P / 'figures'
+OUTDIR = P / '../Manuscritos/Short/figures'
 CT = P / 'data/analysis/40_contact_types/contact_types.tsv'
 DB = P / 'data/db/enzimas_experimental.sqlite'
 

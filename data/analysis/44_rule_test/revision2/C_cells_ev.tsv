@@ -8,17 +8,15 @@ GH13	-1	O3	INV	INV	N	HE:N P:N Me:N	True	True	HE:ABS P:FT Me:FT	False	True
 GH13	-1	O6	INV	INV	N	HE:N P:N Me:N	True	True	HE:ABS P:FT Me:FT	False	True
 GH13	+1	O3	INV	INV	N	P:N	True	True	P:FT	False	True
 GH13	+2	O3	VAR	EXP	M	P:M	True	True	P:FT	False	True
-GH13	+2	O6	EXP	EXP	T	P:T other:T	True	True	P:ABS other:ABS	True	
+GH13	+2	O6	EXP	EXP	T	P:T other:T	True	True	P:FT other:FT	False	True
 GH14	-2	O3	INV	EXP	N	P:N	True	False	P:FT	False	True
 GH14	-2	O6	INV	EXP	N	P:N	True	False	P:FT	False	True
 GH14	-1	O6	INV	INV	N	P:N	True	True	P:FT	False	True
 GH14	+1	O3	INV	INV	N	P:N	True	True	P:FT	False	True
 GH14	+1	O6	INV	INV	T	P:T	False	False	P:FT	False	False
-GH15	-1	O2	INV	INV	N	Me:N	True	True	Me:ABS	True	
-GH15	-1	O3	INV	INV	N	Me:N P:N	True	True	Me:ABS P:FT	False	True
-GH15	-1	O6	INV	INV	N	Me:N P:N other:N	True	True	Me:ABS P:FT other:FT	False	True
-GH15	+1	O2	INV	INV	T	Me:T	False	False	Me:ABS	True	
-GH15	+1	O3	INV	INV	N	P:N Me:N	True	True	P:FT Me:ABS	False	True
+GH15	-1	O3	INV	INV	N	Me:N P:N	True	True	Me:FT P:FT	False	True
+GH15	-1	O6	INV	INV	N	Me:N P:N other:N	True	True	Me:FT P:FT other:FT	False	True
+GH15	+1	O3	INV	INV	N	P:N Me:N	True	True	P:FT Me:FT	False	True
 GH15	+2	O3	EXP	EXP	T	P:T	True	True	P:FT	False	True
 GH13	+1	O6	BUR	INV	M	P:M		False	P:FT	False	
 GH13	+3	O3	MC	EXP	T	P:T		True	P:FT	False	
