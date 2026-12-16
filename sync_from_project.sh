@@ -38,7 +38,7 @@ for f in part1_table.py part2_structures.py part2_pdb_details.py ligands_invento
   cp1 "$S/$f" "$C/$f"
 done
 # --- supporting calculations: common helpers, frames (calc. 3), PROPKA (calc. 1), MM/GBSA series (calc. 9)
-for f in common.py c03_frames.py c01_propka.py c01_collect.py c09_series.py c09_series_summary.py; do
+for f in common.py c03_frames.py; do   # PROPKA and MM/GBSA dropped 2026-12-16: nothing in the paper uses them
   cp1 "$S/calc/$f" "$C/calc/$f"
 done
 # --- analysis: subsites, contact kinds, control, ring distortion, MM/GBSA per subsite, rule test, hydroxyl map, RCSB queries
@@ -78,18 +78,10 @@ cp1 "$R/census/bound_linkages.tsv" "$D/census/bound_linkages.tsv"
 cp1 "$R/census/bound_linkages_checked.tsv" "$D/census/bound_linkages_checked.tsv"
 # --- calculation 3: frames, catalytic residues, conserved water/ion sites, reference mmCIF of each frame
 cpdir "$R/calc/03_frames" "$D/calc/03_frames"
-# --- calculation 1: PROPKA tables (per-entry runs/ left out: 601 MB, regenerable with code/calc/c01_propka.py)
-for f in README.md propka_all.tsv propka_near_ligand.tsv entries.txt guane_entries.txt; do
-  cp1 "$R/calc/01_propka/$f" "$D/calc/01_propka/$f"
-done
 # --- calculation 9: MM/GBSA series, inputs and results only (topologies, coordinates, restart files left out)
-cp1 "$R/calc/09_mmgbsa/README.md" "$D/calc/09_mmgbsa/README.md"
-cp1 "$R/calc/09_mmgbsa/series/series_summary.tsv" "$D/calc/09_mmgbsa/series/series_summary.tsv"
 for d in 5NN5_NOJ 5NN6_MIG 9GTC_A1IO7 9GTW_A1IPC; do
   for f in FINAL_RESULTS_MMPBSA.dat FINAL_DECOMP_MMPBSA.dat complex_in.pdb reduce_out.pdb build.log tleap.in min.in mmgbsa.in \
            lig_in.mol2 lig.mol2 lig.frcmod propka_in.pka; do
-    [ -f "$R/calc/09_mmgbsa/series/$d/$f" ] && cp1 "$R/calc/09_mmgbsa/series/$d/$f" "$D/calc/09_mmgbsa/series/$d/$f"
-  done
 done
 # --- analysis result tables
 cpdir "$R/analysis/33_subsites" "$D/analysis/33_subsites"
