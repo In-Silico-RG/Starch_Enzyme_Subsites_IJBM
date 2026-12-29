@@ -1,38 +1,21 @@
-# A structural map of glucose-hydroxyl recognition in α-amylases and α-glucosidases and its implications for the enzymatic hydrolysis of chemically modified starch
+# Glucose hydroxyl recognition at the subsites of starch-active glycoside hydrolases: implications for the hydrolysis of modified starch
 
-Manuscript, supplementary material, code and data of the article submitted to the *International Journal of
-Biological Macromolecules* (Elsevier). Authors: Nedis I. Acevedo-Viloria (Programa de Doctorado en Ingeniería, Universidad del Magdalena; Departamento de Ingeniería Agroindustrial, Universidad de Sucre), Yurimar Ruiz-Rocha (Departamento de Física, Facultad de Educación y Ciencias, Universidad de Sucre;
+Code and data of this article. Authors: Nedis I. Acevedo-Viloria (Programa de Doctorado en Ingeniería, Universidad del Magdalena; Departamento de Ingeniería Agroindustrial, Universidad de Sucre), Yurimar Ruiz-Rocha (Departamento de Física, Facultad de Educación y Ciencias, Universidad de Sucre;
 Doctorado en Ciencias Físicas, SUE Caribe) and Aldo F. Combariza (corresponding; Grupo de Investigación *in silico*,
 Departamento de Biología y Química, Facultad de Educación y Ciencias, Universidad de Sucre, Sincelejo, Colombia; Doctorado en Ciencias Físicas, SUE Caribe).
 
-## What the paper is
+The `manuscript/` and `submission/` folders hold an earlier version of the text, kept for the record; its numbers are
+superseded where they differ from the ones below and from `data/analysis/48_rescore_chan1984/`.
 
-From an experimental database of 637 PDB entries of 14 starch-active CAZy families (every structure of a family
-superposed on one reference, every density-supported sugar unit assigned a subsite −3 … +3 from the catalytic pair,
-every residue within 4.0 Å named by its position in the family reference frame and classed by kind of contact), the
-paper asks which glucose oxygens each subsite holds.
+## What the article reports
 
-1. **Residue test (Sect. 3.1, Table 1, Table S1).** In GH13 (79 entries, 29 groups at ≥ 50 % identity) and GH31 (18
-   entries, 6 groups), 11 of the 14 hydrogen-bonding positions at subsites −1/+1 carry one residue type in every group
-   (mean m 0.94 against 0.57 for the 3 outer-only ones, two-sided permutation p = 0.009); aliphatic positions vary
-   (pooled H − Al 0.33, p = 0.005; 100 000 permutations, one seed). Settings that weaken the result and a model of m
-   on location, family and class are reported (Table 1, Tables S6–S7).
-2. **Subsite × oxygen map (Sect. 3.2, Figs 3–4).** Over 114 entries of GH13, GH31, GH14 and GH15, each subsite ×
-   oxygen cell gets a contact state (INV fixed, VAR variable, MC main chain, EXP free exposed, BUR free buried).
-3. **Map against experiment (Table 2, Tables S4, S8).** 12 of 14 INV cells agree with published products and kinetics
-   of substituted substrates (GH13 4/4, GH14 4/5, GH15 4/5); a trivial map that blocks every oxygen at −1/+1 agrees in
-   10 of 12 of its blocked cells and differs from the published map at two GH14 cells only (McNemar p = 0.50); the
-   evidence rests mainly on phosphorylated glucan; 17 of 18 cells agree without the three abstract-only cells.
-4. **Free volume (Sect. 3.3, Table 3, Table S2)**, a static steric screen of eight substituents; clean agreement with
-   the literature in 16 of 36 pairs.
-5. **Hypotheses for processing substituted starch (Sect. 3.4).**
-
-The Supplementary material also holds the contact positions (Table S1), unfinished molecular dynamics of three
-glucose-only complexes (S3; not used in the main text), the GH13 map over the 13 α-amylase groups (Table S9), the
-distinct enzymes with UniProt/EC/GH13 subfamily (Table S10) and the numbering concordance with TAKA-amylase and porcine
-pancreatic α-amylase (Table S11). Ring distortion, conserved waters, PROPKA and MM/GBSA, which the article does not
-use, were removed from the Supplementary material in the round-2 revision; their scripts and results remain in `code/`
-and `data/` (steps 12 and 2).
+- From the 553 crystal structures of GH13, GH31, GH14 and GH15, the 114 with a suitable bound sugar give which glucose
+  oxygens the protein holds at each subsite from −3 to +3.
+- At the two subsites flanking the cleaved bond, 11 of the 14 hydrogen-bonding positions of GH13 and GH31 carry the
+  same amino acid in every distinct enzyme.
+- Published hydrolysis data agree at 9 of the 11 oxygens predicted blocked; over all 21 oxygens with a prediction the
+  map scores the same (18 of 21) as a rule blocking every oxygen at −1 and +1.
+- Substituents fit beside 91% of free oxygens against 13% of those held by a conserved residue.
 
 ## Layout
 
@@ -119,13 +102,11 @@ Notes.
    Section S3 are read from the shipped pocket trajectories (`data/analysis/47_md_hydroxyl/traj/`) and the shipped
    per-cell table; the MD is not used in the main text.
 
-## Data availability (text for the article)
+## Archive
 
-The code and the data needed to reproduce every number, table and figure of this article and its Supplementary
-material are available at https://github.com/In-Silico-RG/Starch_Enzyme_Subsites_IJBM: the experimental database
-(SQLite), the per-position, per-unit and per-test result tables, and the scripts that produce them. Atomic coordinates
-are those deposited in the Protein Data Bank under the accession codes listed in `data/pdb_entries.tsv`; they are
-retrieved from the RCSB PDB with `code/download_mmcif.sh`. [PENDIENTE: archived release and DOI]
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25306933 (this DOI always resolves to the latest version). Atomic
+coordinates are those deposited in the Protein Data Bank under the accession codes in `data/pdb_entries.tsv`; they are
+retrieved with `code/download_mmcif.sh`.
 
 ## Licence
 
