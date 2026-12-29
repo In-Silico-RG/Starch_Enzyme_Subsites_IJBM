@@ -1,7 +1,7 @@
 Licence of this repository
 
 Code (everything under code/, sync_from_project.sh): MIT License
-Data, result tables, figures and text (everything under data/, figures/, manuscript/, submission/): Creative Commons
+Data, result tables, figures and text (everything under data/ and figures/): Creative Commons
 Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 Third-party content keeps its own terms: the atomic coordinates are those deposited in the Protein Data Bank (CC0),
 and the CAZy, UniProt, SIFTS and ChEMBL records read by the database builders remain under their providers' terms.

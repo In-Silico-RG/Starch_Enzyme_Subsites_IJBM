@@ -4,9 +4,6 @@ Code and data of this article. Authors: Nedis I. Acevedo-Viloria (Programa de Do
 Doctorado en Ciencias Físicas, SUE Caribe) and Aldo F. Combariza (corresponding; Grupo de Investigación *in silico*,
 Departamento de Biología y Química, Facultad de Educación y Ciencias, Universidad de Sucre, Sincelejo, Colombia; Doctorado en Ciencias Físicas, SUE Caribe).
 
-The `manuscript/` and `submission/` folders hold an earlier version of the text, kept for the record; its numbers are
-superseded where they differ from the ones below and from `data/analysis/48_rescore_chan1984/`.
-
 ## What the article reports
 
 - From the 553 crystal structures of GH13, GH31, GH14 and GH15, the 114 with a suitable bound sugar give which glucose
@@ -21,8 +18,6 @@ superseded where they differ from the ones below and from `data/analysis/48_resc
 
 | Folder / file | Content |
 |---|---|
-| `manuscript/` | `ijbm_main.tex/.pdf` (main text, elsarticle), `ijbm_SI.tex/.pdf` (supplementary material), `ijbm.bib`, `.bbl`; `figures/` holds the figure files the `.tex` include (Figs 1–4, Figs S1–S2) |
-| `submission/` | files uploaded besides the manuscript: highlights (`ijbm_highlights.*`), `cover_letter.tex`, `declarations.md` (CRediT, competing interests, generative AI, funding, data availability), graphical abstract (`graphical_abstract.*`) and `suggested_reviewers.md` |
 | `figures/` | figure candidates (`candidates/`), earlier figure versions not included in the current text, and `references/REFERENCES.md` (list of third-party figures consulted for style; the images themselves are not distributed) |
 | `code/` | every script the numbers, tables and figures depend on (layout below) |
 | `data/` | the database and the result tables those scripts read and write (layout below) |
@@ -44,7 +39,7 @@ code/   part1_table.py part2_structures.py part2_pdb_details.py ligands_inventor
         figures/   fig1_protein_*.py (Fig. 1, Fig. S1)  fig2_v3_*.py (Fig. 2)  fig3_map.py (Fig. 3)
                    figA_*.py (Fig. 4)  figB_fixed_variable.py (Fig. S2)  figdesc_common.py  graphical_abstract.py
                    fig2_v2_*.py fig2_style_*.py fig2_zoom.py fig_contact_classes.py (earlier figure candidates)
-        obsolete_build/   scripts that converted an earlier draft into manuscript/ (do not run: they overwrite it)
+        obsolete_build/   scripts that converted an earlier draft into the manuscript (not needed; kept for the record)
 data/   db/enzimas_experimental.sqlite (41 MB, the whole database) + schema.sql + summaries
         pdb_entries.tsv (the 637 entries: family, method, resolution, release date)
         census/cif_entries.txt (the 645 mmCIF files read, incl. the 8 entries later removed) , bound_linkages*.tsv
@@ -82,8 +77,7 @@ Run from the repository root with the Python environment of `environment.txt`. E
 | 10 | Free volume (Sect. 3.3, Table 3, Table S2) | `python code/analysis/a46_substituent_fit.py` | → `data/analysis/46_substituent_fit/` |
 | 11 | MD of three complexes (Section S3, Table S3; not used in the main text) | systems built from `data/calc/08_md/systems/*/build.leap` (AmberTools 24, GROMACS 2024.4; protocol in Section S5.3); contacts: `python code/analysis/a47_md_hydroxyl_contacts.py` | pocket trajectories `data/analysis/47_md_hydroxyl/traj/` → `data/analysis/47_md_hydroxyl/` |
 | 12 | Ring distortion, waters, PROPKA, MM/GBSA (not in the article since round 2) | `a42_ring_distortion_subsite.py`; `c01_propka.py`, `c01_collect.py`, `si/si_tables_s2_s3.py`; `c09_series.py`, `c09_series_summary.py`, `a43_mmgbsa_subsite.py` | → `data/analysis/42_*`, `data/calc/01_propka/`, `data/calc/09_mmgbsa/`, `data/analysis/43_*` |
-| 12b | Figures | `python code/figures/fig1_protein_layouts.py` (Fig. 1, S1); `fig2_v3_figure.py` (Fig. 2); `fig3_map.py` (Fig. 3); `figA_map_on_molecule.py` (Fig. 4); `figB_fixed_variable.py` (Fig. S2); `graphical_abstract.py` (ChimeraX on the PATH; renders cached, `--rerender` to redo) | → `figures/candidates/`, `manuscript/figures/` |
-| 13 | Manuscript | `cd manuscript && pdflatex ijbm_main && bibtex ijbm_main && pdflatex ijbm_main && pdflatex ijbm_main` (same for `ijbm_SI`) | |
+| 12b | Figures | `python code/figures/fig1_protein_layouts.py` (Fig. 1, S1); `fig2_v3_figure.py` (Fig. 2); `fig3_map.py` (Fig. 3); `figA_map_on_molecule.py` (Fig. 4); `figB_fixed_variable.py` (Fig. S2); `graphical_abstract.py` (ChimeraX on the PATH; renders cached, `--rerender` to redo) | → `figures/candidates/` |
 
 Steps 6 (a44c), 7 (parts A–C, E) and 12 (`si_tables_s2_s3.py`, `c09_series_summary.py`, a43) run from the shipped
 `data/` alone. Steps 2–6, 8–10 and the structure figures need the mmCIF files of step 0.
@@ -111,7 +105,7 @@ retrieved with `code/download_mmcif.sh`.
 ## Licence
 
 Code (`code/`, `sync_from_project.sh`) under the MIT License; data, result tables, figures and text (`data/`,
-`figures/`, `manuscript/`, `submission/`) under CC BY 4.0. See `LICENSE`. PDB coordinates and the records of CAZy,
+`figures/`) under CC BY 4.0. See `LICENSE`. PDB coordinates and the records of CAZy,
 UniProt, SIFTS and ChEMBL keep their providers' terms.
 
 ## Added 2026-12-29 (v1.2.0)
