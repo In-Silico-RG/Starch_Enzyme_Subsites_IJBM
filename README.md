@@ -132,3 +132,13 @@ retrieved from the RCSB PDB with `code/download_mmcif.sh`. [PENDIENTE: archived 
 Code (`code/`, `sync_from_project.sh`) under the MIT License; data, result tables, figures and text (`data/`,
 `figures/`, `manuscript/`, `submission/`) under CC BY 4.0. See `LICENSE`. PDB coordinates and the records of CAZy,
 UniProt, SIFTS and ChEMBL keep their providers' terms.
+
+## Added 2026-12-29 (v1.2.0)
+
+Analyses added after v1.1.0. Each script runs from the repository root.
+
+| Script | What it does | Results |
+|---|---|---|
+| `code/analysis/rescore_2026-12-26.py` | map against experiment with the hydroxyethyl data of Chan et al. (1984) added and one GH14 result (−2, O3) withdrawn; scoring rules unchanged | `data/analysis/48_rescore_chan1984/` (`cells_2026-12-26.tsv`, `rescore_2026-12-26.txt`) |
+| `code/figures/fig3_map_2026-12-26.py` | the map figure with the revised literature marks | `data/analysis/48_rescore_chan1984/fig3_map.pdf`, `.png` |
+| `code/analysis/free_space_holding_atoms_check_2026-12-26.py` | substituent fit repeated with the protein atoms (or side chains) that hold each oxygen removed; needs the mmCIF files (`bash code/download_mmcif.sh`) | `data/analysis/49_free_space_check/` |

@@ -1,0 +1,6 @@
+none  free 131/144 (91%)  fixed 22/168 (13%)  variable 12/56
+      fixed by substituent: {'acetyl': 1, 'carboxymethyl': 4, 'hydroxyethyl': 4, 'hydroxypropyl': 3, 'methyl': 8, 'octenylsuccinyl': 1, 'phosphate': 0, 'succinyl': 1}
+atom  free 131/144 (91%)  fixed 29/168 (17%)  variable 17/56
+      fixed by substituent: {'acetyl': 2, 'carboxymethyl': 4, 'hydroxyethyl': 5, 'hydroxypropyl': 5, 'methyl': 11, 'octenylsuccinyl': 1, 'phosphate': 0, 'succinyl': 1}
+side  free 135/144 (94%)  fixed 72/168 (43%)  variable 29/56
+      fixed by substituent: {'acetyl': 10, 'carboxymethyl': 8, 'hydroxyethyl': 16, 'hydroxypropyl': 13, 'methyl': 19, 'octenylsuccinyl': 1, 'phosphate': 2, 'succinyl': 3}

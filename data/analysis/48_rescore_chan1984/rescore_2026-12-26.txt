@@ -1,0 +1,26 @@
+
+== published: literature cells 23, not tolerated 12
+map 18/19  trivial 16/19  fixed 11/12
+trivial blocked 9/10
+McNemar discordant 2 vs 0, p = 0.50
+disagree: [('GH14', '+1', 'O6')]
+discordant: [(('GH14', '-2', 'O3'), 'map'), (('GH14', '-2', 'O6'), 'map')]
+shuffle all: obs 0.95 mean 0.60 range 0.39-0.81 P = 0.0003
+shuffle fixed: obs 0.92 mean 0.65 range 0.40-0.89 P = 0.0178
+
+== revised: literature cells 25, not tolerated 11
+map 18/21  trivial 18/21  fixed 9/11
+trivial blocked 9/11
+McNemar discordant 1 vs 1, p = 1.00
+disagree: [('GH13', '+1', 'O3'), ('GH14', '+1', 'O6'), ('GH13', '+1', 'O2')]
+discordant: [(('GH14', '-2', 'O6'), 'map'), (('GH13', '+1', 'O2'), 'trivial')]
+shuffle all: obs 0.86 mean 0.61 range 0.42-0.80 P = 0.0042
+shuffle fixed: obs 0.82 mean 0.57 range 0.29-0.83 P = 0.0322
+without phosphate: 13/16; fixed 6/7; miss [('GH13', '-2', 'O6'), ('GH13', '+1', 'O3'), ('GH13', '+1', 'O2')]
+without hydroxyethyl (abstract only): 17/18; fixed 10/11; miss [('GH14', '+1', 'O6')]
+include phosphate 17 phosphate alone 5
+P cells 17 informative 17 agree 16
+Me cells 6 informative 6 agree 6
+HE cells 12 informative 12 agree 9
+glycosyl cells 4 informative 2 agree 2
+other cells 3 informative 3 agree 3
